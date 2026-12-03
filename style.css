@@ -1,0 +1,28 @@
+body {
+    display: flex;
+    justify-content: center;
+    padding-top: 5vh;
+    min-height: 100vh;
+    margin: 0;
+       background: linear-gradient(to bottom, #E0C3FC, #8EC5FC);
+
+}
+
+#main{
+   
+    width:90vw;
+    height:90vh; 
+    border-radius:50px; 
+}
+
+#one{
+  background-color: red;
+  width:40vw;
+  margin: auto;
+  height:10vh;
+  margin-top: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
