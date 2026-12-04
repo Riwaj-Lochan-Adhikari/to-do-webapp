@@ -1,0 +1,4 @@
+My recommendation: Set your minimum supported viewport width to around 320px.
+For your Task Manager project, I'd recommend supporting up to 2560px (2K displays).
+
+test 320 to 2560

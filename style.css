@@ -19,19 +19,24 @@ body {
 #parent_one{
   font-size:2rem;
   background-color: red;
-  min-width:40vw;
+  width:80vw;
   margin: auto;
   height:30vh;
   margin-top: 25px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius:5px; 
+  max-width: 500px;
+  border-radius:8px; 
  
 }
 @media (max-width: 600px) {
     /* CSS for screens 600px or smaller */
     #parent_one {
         margin-top: 0px;
+        max-width: 400px;
     }
+}
+@media (min-width: 1537px) {
+  #parent_one{
+  background-color: aqua;
+  max-width: 5000px;  
+}
 }
